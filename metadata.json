@@ -1,0 +1,6 @@
+{
+  "name": "AI23N Studio - AI Module Proxy & HTML Build Terminal",
+  "description": "Developer AI module proxy workbench, interactive terminal CLI with sh execution, prompt pipeline runner, and live HTML sandbox builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
